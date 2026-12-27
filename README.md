@@ -65,7 +65,7 @@ I am Jay, a self-taught full-stack web developer and digital marketing engineer 
   - :globe_with_meridians: [Bluesky](https://bsky.app/profile/jay52.bsky.social)
   - 🦣 [Mastodon](https://mastodon.social/@jay52_tx)
   - 💀 [DEF CON](https://defcon.social/@jay52_tx)
-  - :bprojecthttps://bit.dev/)
+  - 🧩 [Bit.dev](https://bit.dev)
   - :point_right: [Dribbble](https://dribbble.com/)
   - :seedling: [Showwcase](https://showwcase.com/jkalio52)
   - 🦊 **GitLab:** [![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/Jkalio52/jkalio52)
