@@ -28,7 +28,7 @@
 <!-- [![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=jkalio52&langs_count=5&theme=tokyonight)]()
 -->
 
-![readMe-2](https://user-images.githubusercontent.com/30821820/120253269-8cc5ac00-c24c-11eb-82bf-78d8f37b31d2.png)<img width="595" height="241" alt="ateris-cursor" src="https://github.com/user-attachments/assets/4bd72b20-8d3a-426d-8830-989b016a87de" />
+<img width="595" height="241" alt="ateris-cursor" src="https://github.com/user-attachments/assets/4bd72b20-8d3a-426d-8830-989b016a87de" />
 
 
 ## Table of Contents
