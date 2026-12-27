@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://pediadigital.com" target="_blank" rel="noopener noreferrer">
-    <img width="645" height="291" alt="ateris-cursor" src="https://github.com/user-attachments/assets/4bd72b20-8d3a-426d-8830-989b016a87de"" />
+    <img width="645" height="291" alt="ateris-cursor" src="https://github.com/user-attachments/assets/4bd72b20-8d3a-426d-8830-989b016a87de" />
   </a>
 </p>
 
