@@ -28,7 +28,7 @@
 <!-- [![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=jkalio52&langs_count=5&theme=tokyonight)]()
 -->
 
-<img width="695" height="341" alt="ateris-cursor" src="https://github.com/user-attachments/assets/4bd72b20-8d3a-426d-8830-989b016a87de" />
+<img width="695" height="291" alt="ateris-cursor" src="https://github.com/user-attachments/assets/4bd72b20-8d3a-426d-8830-989b016a87de" />
 
 
 ## Table of Contents
