@@ -48,11 +48,11 @@
 
 I am Jay, a self-taught full-stack web developer and digital marketing engineer from Dallas, Texas. I am interested in writing about and developing [open-source] web app solutions for and with JavaScript, Python, ReactJS, and NodeJS.
 
-<img width="568" height="234" alt="digitalSig4_black" src="https://github.com/user-attachments/assets/18a6a02f-8e1b-4faa-b683-d6c62d3cde70" />
-<img width="471" height="194" alt="digitalSig4" src="https://github.com/user-attachments/assets/d493fd16-5a4c-424e-9ad1-edb7a2bd47ba" />
-
-
-![digitalSig4_black_xs](https://user-images.githubusercontent.com/30821820/121822249-b70f6480-cc63-11eb-9da5-2eb14c4ab6c4.png?thumbnail "Jay's Signature")
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/18a6a02f-8e1b-4faa-b683-d6c62d3cde70">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/d493fd16-5a4c-424e-9ad1-edb7a2bd47ba">
+  <img alt="Jay Kalio Signature" width="160" src="https://github.com/user-attachments/assets/d493fd16-5a4c-424e-9ad1-edb7a2bd47ba">
+</picture>
 
 
 ### Interests :man_technologist:
